@@ -1,0 +1,1 @@
+# scp-sl-spawner-plugin
